@@ -4,8 +4,10 @@
  */
 package schoolmanagementsystem;
 
-import controller.AppController;
+import controller.AppController; //Importing AppController class to control the application
 
+
+//Main class
 public class SchoolManagementSystem {
 
     public static void main(String[] args) {
